@@ -1,0 +1,30 @@
+{
+   "compilerOptions": {
+    "module": "nodenext",
+    "target": "ES2022",
+    "moduleResolution":"node16",
+    "types": ["node"],
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+   "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+  },
+    "include":[    
+    "tests/**.*.ts",
+    "pages/**.*.ts",
+    "fixtures/**.*.ts",
+    "playwright.config.ts"
+    ]
+  
+}
